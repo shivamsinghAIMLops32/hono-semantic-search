@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1776586109612,
+      "tag": "0000_steep_queen_noir",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1776587266075,
+      "tag": "0001_odd_master_chief",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1776588197246,
+      "tag": "0002_stale_deathstrike",
+      "breakpoints": true
+    }
+  ]
+}
